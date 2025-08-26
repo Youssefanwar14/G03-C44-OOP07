@@ -9,6 +9,7 @@ namespace OOP07.Partial
     public partial class Employee
     {
         public partial void Print();
+
        
     }
 }
